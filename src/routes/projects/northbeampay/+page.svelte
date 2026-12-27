@@ -52,20 +52,20 @@
 			content="Guided by four core principles—saying what happened in plain words, always showing progress, giving every card a single job, and prioritizing calm over cleverness—I structured the redesign around immediate proof and built-in error recovery. Rather than treating the project as five disconnected screens, I planned a unified user journey from sign-in to a downloadable receipt where failed uploads or payments explain what went wrong and offer a clear path forward instead of a dead end."
 		/>
 
-		<div class="gap- flex w-full flex-col" in:fly={{ y: 20, duration: 700, delay: 300 }}>
+		<div class="flex w-full flex-col" in:fly={{ y: 20, duration: 700, delay: 300 }}>
 			<div class=" grid w-full grid-cols-[repeat(auto-fit,minmax(min(100%,500px),1fr))] gap-10">
-				<div class="aspect-2/3 w-full overflow-hidden">
+				<div class="aspect-4/5 w-full overflow-hidden">
 					<img
 						class="h-full w-full object-cover object-center transition-transform duration-300 hover:scale-[1.008]"
-						src="https://images.unsplash.com/photo-1797017009040-33579f318fcb?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+						src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
 						alt=""
 					/>
 				</div>
 
-				<div class="aspect-2/3 w-full overflow-hidden">
+				<div class="aspect-4/5 w-full overflow-hidden">
 					<img
 						class="h-full w-full object-cover object-center transition-transform duration-300 hover:scale-[1.008]"
-						src="https://images.unsplash.com/photo-1797033247356-b88a056bf16b?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+						src="https://images.unsplash.com/photo-1496346181985-c973038ae99d?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
 						alt=""
 					/>
 				</div>
@@ -90,7 +90,7 @@
 				<div class="aspect-2/3 w-full overflow-hidden">
 					<img
 						class="h-full w-full object-cover object-center transition-transform duration-300 hover:scale-[1.008]"
-						src="https://images.unsplash.com/photo-1797033247356-b88a056bf16b?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+						src="https://images.unsplash.com/photo-1514066558159-fc8c737ef259?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
 						alt=""
 					/>
 				</div>
@@ -98,14 +98,15 @@
 				<div class="aspect-2/3 w-full overflow-hidden">
 					<img
 						class="h-full w-full object-cover object-center transition-transform duration-300 hover:scale-[1.008]"
-						src="https://images.unsplash.com/photo-1797033247356-b88a056bf16b?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+						src="https://images.unsplash.com/photo-1653762374094-56f02d5ef173?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
 						alt=""
 					/>
 				</div>
+
 				<div class="aspect-2/3 w-full overflow-hidden">
 					<img
 						class="h-full w-full object-cover object-center transition-transform duration-300 hover:scale-[1.008]"
-						src="https://images.unsplash.com/photo-1797033247356-b88a056bf16b?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+						src="https://images.unsplash.com/photo-1628925618251-49bf54092e20?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
 						alt=""
 					/>
 				</div>

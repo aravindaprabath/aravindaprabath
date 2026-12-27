@@ -22,9 +22,11 @@
 </svelte:head>
 
 <div
-	class="bg-app m-auto flex h-screen w-full max-w-[1920px] flex-col items-center justify-start p-5 pt-0 font-tlsans"
+	class="bg-app m-auto no-scrollbar flex h-screen w-full max-w-[1920px] flex-col items-center justify-start p-5 pt-0 font-tlsans"
 >
-	<header class="flex h-20 w-full shrink-0 flex-row items-center justify-between text-sm">
+	<header
+		class="fixed z-50 flex h-20 w-full max-w-[1920px] shrink-0 flex-row items-center justify-between bg-white px-5 text-sm"
+	>
 		<div class="flex flex-row items-center gap-4">
 			<div>
 				<a class=" text-2xl font-semibold text-neutral-950" href="/"> අරවින්ද </a>
@@ -56,7 +58,7 @@
 
 	<main
 		bind:this={container}
-		class="no-scrollbar flex h-screen min-h-0 w-full flex-col items-start justify-start overflow-x-visible overflow-y-auto"
+		class=" flex h-screen min-h-0 w-full flex-col items-start justify-start"
 	>
 		{@render children()}
 	</main>

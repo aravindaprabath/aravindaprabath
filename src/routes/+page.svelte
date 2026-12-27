@@ -8,9 +8,9 @@
 	});
 
 	const northbeamPayCover =
-		'https://images.unsplash.com/photo-1789666728076-dde27f8c7bb9?q=80&w=2179&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+		'https://images.unsplash.com/photo-1514066558159-fc8c737ef259?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 	const canopymetricsCover =
-		'https://images.unsplash.com/photo-1720028383707-91bd36e2e25f?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+		'https://images.unsplash.com/photo-1496346181985-c973038ae99d?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 	const vanguardFinancialCover =
 		'https://images.unsplash.com/photo-1785429756307-764a3f29ae82?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 	const StackStoreCover =
