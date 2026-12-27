@@ -149,15 +149,23 @@
 					Get in contact
 				</a>
 
-				<!-- <a
-					href="https://www.linkedin.com/in/aravindaprabath/"
+				<a
+					href="https://x.com/aravinda_design"
 					target="_blank"
 					rel="noopener noreferrer"
 					class="flex items-center justify-center border-b border-neutral-300 text-[17px] leading-8 text-neutral-500 transition-all delay-100 hover:border-neutral-500 hover:text-neutral-950"
 				>
-					LinkedIn
-				</a> -->
+					WhatsApp
+				</a>
 
+				<a
+					href="https://x.com/aravinda_design"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="flex items-center justify-center border-b border-neutral-300 text-[17px] leading-8 text-neutral-500 transition-all delay-100 hover:border-neutral-500 hover:text-neutral-950"
+				>
+					Telegram
+				</a>
 				<a
 					href="https://x.com/aravinda_design"
 					target="_blank"

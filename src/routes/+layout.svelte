@@ -58,7 +58,7 @@
 
 	<main
 		bind:this={container}
-		class=" flex h-screen min-h-0 w-full flex-col items-start justify-start"
+		class=" mt-20 flex h-screen min-h-0 w-full flex-col items-start justify-start"
 	>
 		{@render children()}
 	</main>
