@@ -1,68 +1,141 @@
-<script lang="ts">
+<script>
 	import { fly } from 'svelte/transition';
 
-	let animationState = $state(false);
+	let show = $state(false);
 
 	$effect(() => {
-		animationState = true;
+		show = true;
 	});
+
+	const northbeamPayCover =
+		'https://images.unsplash.com/photo-1789666728076-dde27f8c7bb9?q=80&w=2179&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+	const canopymetricsCover =
+		'https://images.unsplash.com/photo-1720028383707-91bd36e2e25f?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+	const vanguardFinancialCover =
+		'https://images.unsplash.com/photo-1785429756307-764a3f29ae82?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+	const StackStoreCover =
+		'https://images.unsplash.com/photo-1760530615627-c7b1d14ec740?q=80&w=2508&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+	const eyeCandyCover =
+		'https://images.unsplash.com/photo-1720029204991-0cfe71d296b9?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+
+	let projectList = $state([
+		{
+			projectName: 'Solstice',
+			projectCover: northbeamPayCover,
+			description:
+				'A vibrant visual identity and editorial system for a culture-forward creative festival, balancing bold typography with a warm, sunlit palette.',
+			projectUrl: '/projects/northbeampay'
+		},
+
+		{
+			projectName: 'Wild Common',
+			projectCover: canopymetricsCover,
+			description:
+				'A nature-led brand world for an independent goods company, built through organic forms, expressive print, and considered packaging.',
+			projectUrl: '/canopymetrics'
+		},
+		{
+			projectName: 'Good Measure',
+			projectCover: vanguardFinancialCover,
+			description:
+				'A playful identity and campaign for a modern craft spirits studio, pairing rich illustration with a precise, collectible design language.',
+			projectUrl: '/vanguardfinancial'
+		},
+		{
+			projectName: 'Field Notes',
+			projectCover: StackStoreCover,
+			description:
+				'A tactile publication and digital archive celebrating everyday landscapes through photography, interviews, maps, and experimental layouts.',
+			projectUrl: '/stackstore'
+		},
+		{
+			projectName: 'Kinetica',
+			projectCover: eyeCandyCover,
+			description:
+				'A motion-led identity for an independent design studio, exploring rhythm, transformation, and bright geometric forms across digital and print.',
+			projectUrl: '/eyecandy'
+		},
+		{
+			projectName: 'Sunday Service',
+			projectCover: northbeamPayCover,
+			description:
+				'A relaxed hospitality brand and launch campaign rooted in long lunches, local makers, expressive menus, and sun-drenched moments.',
+			projectUrl: '/northbeampay'
+		},
+
+		{
+			projectName: 'The Green Room',
+			projectCover: canopymetricsCover,
+			description:
+				'A bold brand refresh for a community arts space, translating its creative energy into a flexible sign system and an inviting digital experience.',
+			projectUrl: './canopymetrics'
+		},
+		{
+			projectName: 'Odd Objects',
+			projectCover: vanguardFinancialCover,
+			description:
+				'A whimsical art direction project celebrating curious objects, unconventional materials, and the visual stories hidden in ordinary things.',
+			projectUrl: './vanguardfinancial'
+		}
+	]);
 </script>
 
-<div
-	class="hide-scrollbar flex h-full flex-1 items-center justify-center overflow-y-auto bg-cover bg-center bg-no-repeat md:pb-0"
->
-	{#if animationState}
+<div class="mb-10 flex h-auto w-full">
+	{#if show}
 		<div
 			in:fly={{ y: 20, duration: 800 }}
 			id="myDiv"
-			class="flex h-max w-full shrink-0 flex-col items-start justify-start p-5 md:w-150"
+			class="flex h-max w-full shrink-0 flex-col items-start justify-start py-30 md:w-250"
 		>
 			<!-- logo  -->
-			<div class=" mb-5 flex h-auto w-full flex-col">
+			<div class=" mb-3 flex h-auto w-full flex-col">
 				<div>
-					<img src="/lib/assets/images/logo-markes.jpg" alt="" />
+					<div class=" text-2xl font-semibold text-neutral-950">Hey, I'm Aravinda</div>
 				</div>
-				<div>
-					<div class="font-timelesssans text-xl font-semibold">Hey, I'm Aravinda</div>
-				</div>
-				<div class=" italic">Product, Brand & Graphic Designer</div>
+				<div class=" text-lg text-neutral-500">Product (UI/UX) • Brand • Graphic • Photography</div>
 				<!-- <div class=" italic">Product • Brand • Graphic Designer</div> -->
 			</div>
 			<!-- logo  -->
 
 			<!-- Intro  -->
 			<div class=" mb-10 flex w-full flex-col justify-start gap-5">
-				<div class="">
-					Designing purposeful design systems, user interfaces, visual identities, and brand assets
+				<div class=" text-xl leading-8 text-neutral-500">
+					<!-- Designing purposeful design systems, user interfaces, visual identities, and brand assets
 					for modern products and growing teams. Currently available for remote freelance, full-time
-					or contract collaborations.
+					or contract collaborations.  -->
+
+					This is my design studio and creative playground, a space to explore, experiment, and
+					share ideas. In a digital world crowded with AI, people are craving work that feels
+					genuine, meaningful, and impactful. Everything I create is rooted in human emotion,
+					intuition, and real craft rather than automation. Occasionally, I partner with clients on
+					brand and design work.
 				</div>
-				<div class="flex flex-row flex-wrap">
+				<!-- <div class="flex flex-row flex-wrap gap-2">
 					<a
-						href="https://dribbble.com/aravinda"
+						href="mailto:apranthilaka@gmail.com,apranthilaka@outlook.com"
 						target="_blank"
 						rel="noopener noreferrer"
-						class="w-auto rounded-md border bg-neutral-950 px-4 py-2 text-[14px] text-white"
+						class="w-auto rounded-md border bg-neutral-950 px-4 py-2 text-lg text-white"
 					>
-						Dribbble Portfolio
+						Get in contact
 					</a>
 					<a
-						href="https://casestudies.apranthilaka.workers.dev/"
+						href="mailto:apranthilaka@gmail.com,apranthilaka@outlook.com"
 						target="_blank"
 						rel="noopener noreferrer"
-						class="rounded-md border bg-neutral-950 px-4 py-2 text-[14px] text-white"
+						class="w-auto rounded-md border bg-neutral-950 px-4 py-2 text-lg text-white"
 					>
-						Case Studies (...updating)
+						WhatsApp
 					</a>
-					<!-- <a
-						href="https://monkworkstudio.com/"
+					<a
+						href="mailto:apranthilaka@gmail.com,apranthilaka@outlook.com"
 						target="_blank"
 						rel="noopener noreferrer"
-						class="rounded-md border bg-neutral-950 px-4 py-2 text-[14px] text-white"
+						class="w-auto rounded-md border bg-neutral-950 px-4 py-2 text-lg text-white"
 					>
-						Design Studio (...updating)
-					</a> -->
-				</div>
+						Telegram
+					</a>
+				</div> -->
 			</div>
 			<!-- Intro  -->
 			<!-- main links  -->
@@ -71,49 +144,60 @@
 					href="mailto:apranthilaka@gmail.com,apranthilaka@outlook.com"
 					target="_blank"
 					rel="noopener noreferrer"
-					class="flex items-center justify-center text-[15px] text-neutral-950 hover:underline"
+					class="flex items-center justify-center border-b border-neutral-300 text-[17px] leading-8 text-neutral-500 transition-all delay-100 hover:border-neutral-500 hover:text-neutral-950"
 				>
 					Get in contact
 				</a>
 
-				<a
+				<!-- <a
 					href="https://www.linkedin.com/in/aravindaprabath/"
 					target="_blank"
 					rel="noopener noreferrer"
-					class="flex items-center justify-center text-[15px] text-neutral-950 hover:underline"
+					class="flex items-center justify-center border-b border-neutral-300 text-[17px] leading-8 text-neutral-500 transition-all delay-100 hover:border-neutral-500 hover:text-neutral-950"
 				>
 					LinkedIn
-				</a>
+				</a> -->
 
-				<a
-					href="https://www.linkedin.com/in/aravindaprabath/"
-					target="_blank"
-					rel="noopener noreferrer"
-					class="flex items-center justify-center text-[15px] text-neutral-950 hover:underline"
-				>
-					LinkedIn
-				</a>
 				<a
 					href="https://x.com/aravinda_work"
 					target="_blank"
 					rel="noopener noreferrer"
-					class="flex items-center justify-center text-[15px] text-neutral-950 hover:underline"
+					class="flex items-center justify-center border-b border-neutral-300 text-[17px] leading-8 text-neutral-500 transition-all delay-100 hover:border-neutral-500 hover:text-neutral-950"
 				>
 					Twitter/X
 				</a>
-
 			</div>
 			<!-- main links   -->
 		</div>
 	{/if}
 </div>
 
-<style>
-	.hide-scrollbar {
-		scrollbar-width: none; /* Firefox */
-		-ms-overflow-style: none; /* old Edge/IE */
-	}
-	.hide-scrollbar::-webkit-scrollbar {
-		display: none; /* Chrome, Safari, mobile browsers */
-	}
-</style>
+<div class="flex flex-col items-center gap-10">
+	<div class="grid w-full grid-cols-[repeat(auto-fit,minmax(min(100%,500px),1fr))] gap-10">
+		{#each projectList as project, index (project.projectName)}
+			<a
+				href={project.projectUrl}
+				in:fly|global={{ y: 50, duration: 500, delay: 100 + index * 150 }}
+				class="mb-3 flex flex-col overflow-hidden"
+			>
+				<div class="aspect-4/5 w-full overflow-hidden">
+					<img
+						class="h-full w-full object-cover object-center transition-transform duration-300 hover:scale-[1.008]"
+						src={project.projectCover}
+						alt={project.projectName}
+					/>
+				</div>
+				<div class="flex-1 bg-white py-3">
+					<p class="mt-2 text-xl font-semibold text-neutral-950">
+						{project.projectName}
+					</p>
+					<p class="mt-1 line-clamp-2 text-[20px] leading-7 text-neutral-500">
+						{project.description}
+					</p>
+				</div>
+			</a>
+		{/each}
+	</div>
+</div>
+
+<!-- Monkwork crafts original brand and visual identities. In a digital world full of AI, audiences are actively searching for what’s genuine. We deliver authentic, human-made work that sets your company apart and earns real customer trust. We don’t use AI for our work, everything we create is original, embracing human emotion, creativity, and real human effort over automationt—because human-made is the new luxury. -->

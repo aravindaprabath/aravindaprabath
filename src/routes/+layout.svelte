@@ -1,13 +1,76 @@
 <script lang="ts">
 	import './layout.css';
-  import favicon from '#lib/assets/favicon.svg';
+	import favicon from '#lib/assets/favicon.svg';
 	import type { LayoutProps } from './$types';
 
 	let { children }: LayoutProps = $props();
+
+	import { afterNavigate } from '$app/navigation';
+
+	let container;
+
+	afterNavigate(({ type }) => {
+		// leave back/forward alone
+		if (type !== 'popstate') {
+			container?.scrollTo({ top: 0, behavior: 'instant' });
+		}
+	});
 </script>
 
+<svelte:head>
+	<link rel="icon" href={favicon} />
+</svelte:head>
+
 <div
-	class="font-timelesssans flex h-screen w-full flex-col items-center justify-center overflow-hidden bg-white text-base text-neutral-950"
+	class="bg-app m-auto flex h-screen w-full max-w-[1920px] flex-col items-center justify-start p-5 pt-0 font-tlsans"
 >
-	{@render children()}
+	<header class="flex h-20 w-full shrink-0 flex-row items-center justify-between text-sm">
+		<div class="flex flex-row items-center gap-4">
+			<div>
+				<a class=" text-2xl font-semibold text-neutral-950" href="/"> අරවින්ද </a>
+			</div>
+		</div>
+
+		<div class="flex flex-row items-center gap-5 text-base">
+			<a
+				class="flex items-center justify-center border-b border-white text-[17px] leading-8 text-neutral-500 transition-all delay-50 hover:border-neutral-500 hover:text-neutral-950"
+				href="/aboutus"
+			>
+				About
+			</a>
+			<a
+				class="flex items-center justify-center border-b border-white text-[17px] leading-8 text-neutral-500 transition-all delay-50 hover:border-neutral-500 hover:text-neutral-950"
+				href="/projects"
+			>
+				Projects
+			</a>
+
+			<a
+				class="flex items-center justify-center border-b border-white text-[17px] leading-8 text-neutral-500 transition-all delay-50 hover:border-neutral-500 hover:text-neutral-950"
+				href="/contact"
+			>
+				Contact
+			</a>
+		</div>
+	</header>
+
+	<main
+		bind:this={container}
+		class="no-scrollbar flex h-screen min-h-0 w-full flex-col items-start justify-start overflow-x-visible overflow-y-auto"
+	>
+		{@render children()}
+	</main>
 </div>
+
+<style>
+	/* Hide scrollbar for Chrome, Safari, and Opera */
+	.no-scrollbar::-webkit-scrollbar {
+		display: none;
+	}
+
+	/* Hide scrollbar for IE, Edge, and Firefox */
+	.no-scrollbar {
+		-ms-overflow-style: none; /* IE and Edge */
+		scrollbar-width: none; /* Firefox */
+	}
+</style>
