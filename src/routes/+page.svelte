@@ -106,9 +106,9 @@
 
 					This is my design studio and creative playground, a space to explore, experiment, and
 					share ideas. In a digital world crowded with AI, people are craving work that feels
-					genuine, meaningful, and impactful. Everything I create is rooted in human emotion,
-					intuition, and real craft rather than automation. Occasionally, I partner with clients on
-					brand and design work.
+					genuine and meaningful. Everything I create is rooted in human emotion, intuition, and
+					real craft rather than automation. Occasionally, I partner with clients on brand and
+					design work.
 				</div>
 				<!-- <div class="flex flex-row flex-wrap gap-2">
 					<a
