@@ -85,7 +85,7 @@
 		<div
 			in:fly={{ y: 20, duration: 800 }}
 			id="myDiv"
-			class=" mt-10 flex h-max w-full shrink-0 flex-col items-start justify-start border py-0 md:w-250 md:py-20"
+			class=" mt-10 flex h-max w-full shrink-0 flex-col items-start justify-start py-0 md:w-250 md:py-20"
 		>
 			<!-- logo  -->
 			<div class=" mb-3 flex h-auto w-full flex-col">

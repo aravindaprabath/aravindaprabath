@@ -22,10 +22,10 @@
 </svelte:head>
 
 <div
-	class="bg-app m-auto no-scrollbar flex w-full max-w-[1920px] flex-col items-center justify-start border p-5 pt-0 font-tlsans"
+	class="bg-app m-auto no-scrollbar flex w-full max-w-[1920px] flex-col items-center justify-start p-5 pt-0 font-tlsans"
 >
 	<header
-		class=" fixed z-50 flex h-25 w-full max-w-[1920px] shrink-0 flex-col items-center justify-center border bg-white px-5 text-sm sm:flex-row sm:justify-between"
+		class=" fixed z-50 flex h-25 w-full max-w-[1920px] shrink-0 flex-col items-center justify-center bg-white px-5 text-sm sm:flex-row sm:justify-between"
 	>
 		<div class="flex flex-row items-center gap-4">
 			<a class="  text-xl font-semibold text-neutral-950" href="/"> අරවින්ද </a>
