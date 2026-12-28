@@ -31,7 +31,7 @@
 			<a class=" text-xl font-semibold text-neutral-950" href="/"> අරවින්ද </a>
 		</div>
 
-		<div class="flex flex-row items-center gap-5 text-base">
+		<div class="flex flex-row flex-wrap items-center gap-5 text-base">
 			<a
 				class="flex items-center justify-center border-b border-white text-[17px] leading-8 text-neutral-500 transition-all delay-50 hover:border-neutral-500 hover:text-neutral-950"
 				href="/aboutus"
