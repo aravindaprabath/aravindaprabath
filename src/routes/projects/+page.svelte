@@ -110,10 +110,11 @@
 				<!-- logo  -->
 				<div class=" mb-3 flex h-auto w-full flex-col">
 					<div>
-						<div class=" text-2xl font-semibold text-neutral-950">Hey, I'm Aravinda</div>
+						<div class=" text-4xl font-bold text-neutral-950">My Projects</div>
 					</div>
-					<div class=" text-lg text-neutral-500">
-						Product (UI/UX) • Brand • Graphic • Photography
+					<div class=" mt-2 font-figtree text-2xl leading-9 text-neutral-600">
+						A multidisciplinary archive spanning product design, brand identity, graphic design, and
+						photography.
 					</div>
 					<!-- <div class=" italic">Product • Brand • Graphic Designer</div> -->
 				</div>
@@ -126,11 +127,8 @@
 					for modern products and growing teams. Currently available for remote freelance, full-time
 					or contract collaborations.  -->
 
-						This is my design studio and creative playground, a space to explore, experiment, and
-						share ideas. In a digital world crowded with AI, people are craving work that feels
-						genuine and meaningful. Everything I create is rooted in human emotion, intuition, and
-						real craft rather than automation. Occasionally, I partner with clients on brand and
-						design work.
+						Client commissions sit alongside independent experiments—each approached with the same
+						level of craft and attention to detail. Filter by discipline below to explore.
 					</div>
 					<!-- <div class="flex flex-row flex-wrap gap-2">
 					<a
@@ -162,6 +160,18 @@
 				<!-- Intro  -->
 				<!-- main links  -->
 				<div class=" flex h-auto w-full flex-row flex-wrap justify-start gap-5">
+					<button
+						type="button"
+						onclick={() => (activeCategory = null)}
+						aria-pressed={activeCategory === null}
+						class="flex cursor-pointer items-center justify-center border-b text-[17px] leading-8 transition-all delay-100 {activeCategory ===
+						null
+							? 'border-neutral-950 text-neutral-950'
+							: 'border-neutral-300 text-neutral-500 hover:border-neutral-500 hover:text-neutral-950'}"
+					>
+						All Projects
+					</button>
+
 					<button
 						type="button"
 						onclick={() =>

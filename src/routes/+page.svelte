@@ -1,4 +1,5 @@
 <script>
+	import Heading from '#lib/components/Heading.svelte';
 	import { fly } from 'svelte/transition';
 
 	let show = $state(false);
@@ -90,9 +91,11 @@
 			<!-- logo  -->
 			<div class=" mb-3 flex h-auto w-full flex-col">
 				<div>
-					<div class=" text-2xl font-semibold text-neutral-950">Hey, I'm Aravinda</div>
+					<div class=" text-4xl font-bold text-neutral-950">Hey, I'm Aravinda</div>
 				</div>
-				<div class=" text-lg text-neutral-500">Product (UI/UX) • Brand • Graphic • Photography</div>
+				<div class=" mt-2 font-figtree text-2xl leading-9 text-neutral-600">
+					Product (UI/UX) • Brand • Graphic • Photography
+				</div>
 				<!-- <div class=" italic">Product • Brand • Graphic Designer</div> -->
 			</div>
 			<!-- logo  -->
