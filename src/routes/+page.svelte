@@ -139,7 +139,7 @@
 			</div>
 			<!-- Intro  -->
 			<!-- main links  -->
-			<div class=" flex h-auto w-full flex-row flex-wrap justify-start gap-5">
+			<!-- <div class=" flex h-auto w-full flex-row flex-wrap justify-start gap-5">
 				<a
 					href="mailto:apranthilaka@gmail.com,apranthilaka@outlook.com"
 					target="_blank"
@@ -174,7 +174,7 @@
 				>
 					Twitter/X
 				</a>
-			</div>
+			</div> -->
 			<!-- main links   -->
 		</div>
 	{/if}

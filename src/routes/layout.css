@@ -1,4 +1,4 @@
-@import url('https://googleapis.com');
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Yesteryear&display=swap');
 @import 'tailwindcss';
 @plugin '@tailwindcss/forms';
 @plugin '@tailwindcss/typography';
@@ -78,6 +78,9 @@
 
 	/* Or creates a `font-figtree` utility class */
 	--font-figtree: 'Figtree', sans-serif;
+
+	/* Creates a `font-yesteryear` utility class */
+	--font-yesteryear: 'Yesteryear', cursive;
 
 	/* timeless font  */
 	--font-tlsans: 'Timeless Sans', ui-sans-serif, system-ui, sans-serif;
