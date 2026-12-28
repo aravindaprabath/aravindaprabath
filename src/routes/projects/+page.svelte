@@ -2,6 +2,7 @@
 	import { fly } from 'svelte/transition';
 
 	let show = $state(false);
+	let activeCategory = $state(null);
 
 	$effect(() => {
 		show = true;
@@ -18,6 +19,7 @@
 		{
 			projectName: '01. Northbeam Pay',
 			projectCover: northbeamPayCover,
+			categories: ['Product Design', 'Branding', 'Photography'],
 			description:
 				'Clearpath for Northbeam Pay Redesigning a small-business payments platform to replace fragmented screens with clear transaction feedback, reliable document uploads, and trustworthy revenue data.',
 			projectUrl: '/projects/northbeampay'
@@ -26,6 +28,7 @@
 		{
 			projectName: '02. Canopy Metrics',
 			projectCover: canopymetricsCover,
+			categories: ['Product Design', 'Branding', 'Photography'],
 			description:
 				'Canopy Metrics Designing an enterprise ESG reporting platform from the ground up to replace scattered supplier spreadsheets with automated emissions tracking and audit-ready compliance.',
 			projectUrl: '/projects/canopymetrics'
@@ -33,6 +36,7 @@
 		{
 			projectName: '03. Vanguard Financial',
 			projectCover: vanguardFinancialCover,
+			categories: ['Product Design', 'Branding'],
 			description:
 				'Vanguard Financial Systems (VFS) for Aether Treasury Redesigning an enterprise treasury platform to replace manual spreadsheets with real-time cash tracking and automated currency hedging.',
 			projectUrl: '/projects/vanguardfinancial'
@@ -40,6 +44,7 @@
 		{
 			projectName: '04. StackStore',
 			projectCover: StackStoreCover,
+			categories: ['Product Design', 'Branding', 'Graphic Design'],
 			description:
 				'StackStore UX Revamp As part of a recent UX initiative, I collaborated with a local e-commerce platform to audit the existing experience and solve critical usability bottlenecks. This case study highlights key friction points discovered during the audit and details the targeted design solutions implemented to optimize the overall user journey.',
 			projectUrl: '/projects/stackstore'
@@ -47,6 +52,7 @@
 		{
 			projectName: '05. Components',
 			projectCover: eyeCandyCover,
+			categories: ['Graphic Design', 'Photography'],
 			description:
 				'I love designing and experimenting with app components. After years of bringing ideas to life in Figma, I moved to code to explore polished interactions, responsive layouts, and real-world behavior—then test the results here.',
 			projectUrl: '/projects/eyecandy'
@@ -54,6 +60,7 @@
 		{
 			projectName: '06. Northbeam Pay',
 			projectCover: northbeamPayCover,
+			categories: ['Product Design', 'Branding'],
 			description:
 				'Clearpath for Northbeam Pay Redesigning a small-business payments platform to replace fragmented screens with clear transaction feedback, reliable document uploads, and trustworthy revenue data.',
 			projectUrl: '/projects/northbeampay'
@@ -62,6 +69,7 @@
 		{
 			projectName: '07. Canopy Metrics',
 			projectCover: canopymetricsCover,
+			categories: ['Product Design', 'Branding'],
 			description:
 				'Canopy Metrics Designing an enterprise ESG reporting platform from the ground up to replace scattered supplier spreadsheets with automated emissions tracking and audit-ready compliance.',
 			projectUrl: '/projects/canopymetrics'
@@ -69,6 +77,7 @@
 		{
 			projectName: '08. Vanguard Financial',
 			projectCover: vanguardFinancialCover,
+			categories: ['Product Design', 'Branding'],
 			description:
 				'Vanguard Financial Systems (VFS) for Aether Treasury Redesigning an enterprise treasury platform to replace manual spreadsheets with real-time cash tracking and automated currency hedging.',
 			projectUrl: '/projects/vanguardfinancial'
@@ -76,11 +85,18 @@
 		{
 			projectName: '09. StackStore',
 			projectCover: StackStoreCover2,
+			categories: ['Product Design', 'Branding', 'Graphic Design'],
 			description:
 				'StackStore UX Revamp As part of a recent UX initiative, I collaborated with a local e-commerce platform to audit the existing experience and solve critical usability bottlenecks. This case study highlights key friction points discovered during the audit and details the targeted design solutions implemented to optimize the overall user journey.',
 			projectUrl: '/projects/stackstore'
 		}
 	]);
+
+	let filteredProjects = $derived(
+		activeCategory
+			? projectList.filter((project) => project.categories.includes(activeCategory))
+			: projectList
+	);
 </script>
 
 <div class="flex flex-col items-center">
@@ -146,47 +162,62 @@
 				<!-- Intro  -->
 				<!-- main links  -->
 				<div class=" flex h-auto w-full flex-row flex-wrap justify-start gap-5">
-					<a
-						href="mailto:apranthilaka@gmail.com,apranthilaka@outlook.com"
-						target="_blank"
-						rel="noopener noreferrer"
-						class="flex items-center justify-center border-b border-neutral-300 text-[17px] leading-8 text-neutral-500 transition-all delay-100 hover:border-neutral-500 hover:text-neutral-950"
+					<button
+						type="button"
+						onclick={() =>
+							(activeCategory = activeCategory === 'Product Design' ? null : 'Product Design')}
+						aria-pressed={activeCategory === 'Product Design'}
+						class="flex cursor-pointer items-center justify-center border-b text-[17px] leading-8 transition-all delay-100 {activeCategory ===
+						'Product Design'
+							? 'border-neutral-950 text-neutral-950'
+							: 'border-neutral-300 text-neutral-500 hover:border-neutral-500 hover:text-neutral-950'}"
 					>
-						Get in contact
-					</a>
+						Product Design
+					</button>
 
-					<a
-						href="https://x.com/aravinda_design"
-						target="_blank"
-						rel="noopener noreferrer"
-						class="flex items-center justify-center border-b border-neutral-300 text-[17px] leading-8 text-neutral-500 transition-all delay-100 hover:border-neutral-500 hover:text-neutral-950"
+					<button
+						type="button"
+						onclick={() => (activeCategory = activeCategory === 'Branding' ? null : 'Branding')}
+						aria-pressed={activeCategory === 'Branding'}
+						class="flex cursor-pointer items-center justify-center border-b text-[17px] leading-8 transition-all delay-100 {activeCategory ===
+						'Branding'
+							? 'border-neutral-950 text-neutral-950'
+							: 'border-neutral-300 text-neutral-500 hover:border-neutral-500 hover:text-neutral-950'}"
 					>
-						WhatsApp
-					</a>
+						Branding
+					</button>
 
-					<a
-						href="https://x.com/aravinda_design"
-						target="_blank"
-						rel="noopener noreferrer"
-						class="flex items-center justify-center border-b border-neutral-300 text-[17px] leading-8 text-neutral-500 transition-all delay-100 hover:border-neutral-500 hover:text-neutral-950"
+					<button
+						type="button"
+						onclick={() =>
+							(activeCategory = activeCategory === 'Graphic Design' ? null : 'Graphic Design')}
+						aria-pressed={activeCategory === 'Graphic Design'}
+						class="flex cursor-pointer items-center justify-center border-b text-[17px] leading-8 transition-all delay-100 {activeCategory ===
+						'Graphic Design'
+							? 'border-neutral-950 text-neutral-950'
+							: 'border-neutral-300 text-neutral-500 hover:border-neutral-500 hover:text-neutral-950'}"
 					>
-						Telegram
-					</a>
-					<a
-						href="https://x.com/aravinda_design"
-						target="_blank"
-						rel="noopener noreferrer"
-						class="flex items-center justify-center border-b border-neutral-300 text-[17px] leading-8 text-neutral-500 transition-all delay-100 hover:border-neutral-500 hover:text-neutral-950"
+						Graphic Design
+					</button>
+					<button
+						type="button"
+						onclick={() =>
+							(activeCategory = activeCategory === 'Photography' ? null : 'Photography')}
+						aria-pressed={activeCategory === 'Photography'}
+						class="flex cursor-pointer items-center justify-center border-b text-[17px] leading-8 transition-all delay-100 {activeCategory ===
+						'Photography'
+							? 'border-neutral-950 text-neutral-950'
+							: 'border-neutral-300 text-neutral-500 hover:border-neutral-500 hover:text-neutral-950'}"
 					>
-						Twitter/X
-					</a>
+						Photography
+					</button>
 				</div>
 				<!-- main links   -->
 			</div>
 		{/if}
 	</div>
 	<div class="grid w-full grid-cols-[repeat(auto-fit,minmax(min(100%,500px),1fr))] gap-10">
-		{#each projectList as project, index (project.projectName)}
+		{#each filteredProjects as project, index (project.projectName)}
 			<a
 				href={project.projectUrl}
 				in:fly|global={{ y: 50, duration: 500, delay: 100 + index * 150 }}
