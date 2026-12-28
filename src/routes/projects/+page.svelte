@@ -127,10 +127,10 @@
 						type="button"
 						onclick={() => (activeCategory = null)}
 						aria-pressed={activeCategory === null}
-						class="flex cursor-pointer items-center justify-center border-b text-[17px] leading-8 transition-all delay-100 {activeCategory ===
+						class=" flex h-11 cursor-pointer items-center justify-center text-[17px] leading-8 transition-all delay-100 {activeCategory ===
 						null
-							? 'border-neutral-950 text-neutral-950'
-							: 'border-neutral-300 text-neutral-500 hover:border-neutral-500 hover:text-neutral-950'}"
+							? 'border-b border-neutral-800 text-neutral-950'
+							: 'text-neutral-500 hover:text-neutral-950'}"
 					>
 						All Projects
 					</button>
@@ -140,10 +140,10 @@
 						onclick={() =>
 							(activeCategory = activeCategory === 'Product Design' ? null : 'Product Design')}
 						aria-pressed={activeCategory === 'Product Design'}
-						class="flex cursor-pointer items-center justify-center border-b text-[17px] leading-8 transition-all delay-100 {activeCategory ===
+						class=" flex h-11 cursor-pointer items-center justify-center text-[17px] leading-8 transition-all delay-100 {activeCategory ===
 						'Product Design'
-							? 'border-neutral-950 text-neutral-950'
-							: 'border-neutral-300 text-neutral-500 hover:border-neutral-500 hover:text-neutral-950'}"
+							? 'border-b border-neutral-800 text-neutral-950'
+							: 'text-neutral-500 hover:text-neutral-950'}"
 					>
 						Product Design
 					</button>
@@ -152,10 +152,10 @@
 						type="button"
 						onclick={() => (activeCategory = activeCategory === 'Branding' ? null : 'Branding')}
 						aria-pressed={activeCategory === 'Branding'}
-						class="flex cursor-pointer items-center justify-center border-b text-[17px] leading-8 transition-all delay-100 {activeCategory ===
+						class="flex h-11 cursor-pointer items-center justify-center text-[17px] leading-8 transition-all delay-100 {activeCategory ===
 						'Branding'
-							? 'border-neutral-950 text-neutral-950'
-							: 'border-neutral-300 text-neutral-500 hover:border-neutral-500 hover:text-neutral-950'}"
+							? 'border-b border-neutral-800 text-neutral-950'
+							: 'text-neutral-500 hover:text-neutral-950'}"
 					>
 						Branding
 					</button>
@@ -165,10 +165,10 @@
 						onclick={() =>
 							(activeCategory = activeCategory === 'Graphic Design' ? null : 'Graphic Design')}
 						aria-pressed={activeCategory === 'Graphic Design'}
-						class="flex cursor-pointer items-center justify-center border-b text-[17px] leading-8 transition-all delay-100 {activeCategory ===
+						class="flex h-11 cursor-pointer items-center justify-center text-[17px] leading-8 transition-all delay-100 {activeCategory ===
 						'Graphic Design'
-							? 'border-neutral-950 text-neutral-950'
-							: 'border-neutral-300 text-neutral-500 hover:border-neutral-500 hover:text-neutral-950'}"
+							? 'border-b border-neutral-800 text-neutral-950'
+							: 'text-neutral-500 hover:text-neutral-950'}"
 					>
 						Graphic Design
 					</button>
@@ -177,10 +177,10 @@
 						onclick={() =>
 							(activeCategory = activeCategory === 'Photography' ? null : 'Photography')}
 						aria-pressed={activeCategory === 'Photography'}
-						class="flex cursor-pointer items-center justify-center border-b text-[17px] leading-8 transition-all delay-100 {activeCategory ===
+						class="flex h-11 cursor-pointer items-center justify-center text-[17px] leading-8 transition-all delay-100 {activeCategory ===
 						'Photography'
-							? 'border-neutral-950 text-neutral-950'
-							: 'border-neutral-300 text-neutral-500 hover:border-neutral-500 hover:text-neutral-950'}"
+							? 'border-b border-neutral-800 text-neutral-950'
+							: 'text-neutral-500 hover:text-neutral-950'}"
 					>
 						Photography
 					</button>
