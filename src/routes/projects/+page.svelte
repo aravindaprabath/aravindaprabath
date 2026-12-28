@@ -83,19 +83,23 @@
 	]);
 </script>
 
-<div class="flex flex-col items-center gap-10">
+<div class="flex flex-col items-center">
 	<div class="mb-10 flex h-auto w-full">
 		{#if show}
 			<div
 				in:fly={{ y: 20, duration: 800 }}
 				id="myDiv"
-				class="flex h-max w-full shrink-0 flex-col items-start justify-start py-30 md:w-250"
+				class=" mt-10 flex h-max w-full shrink-0 flex-col items-start justify-start border py-0 md:w-250 md:py-20"
 			>
 				<!-- logo  -->
 				<div class=" mb-3 flex h-auto w-full flex-col">
 					<div>
 						<div class=" text-2xl font-semibold text-neutral-950">Hey, I'm Aravinda</div>
 					</div>
+					<div class=" text-lg text-neutral-500">
+						Product (UI/UX) • Brand • Graphic • Photography
+					</div>
+					<!-- <div class=" italic">Product • Brand • Graphic Designer</div> -->
 				</div>
 				<!-- logo  -->
 
@@ -108,12 +112,76 @@
 
 						This is my design studio and creative playground, a space to explore, experiment, and
 						share ideas. In a digital world crowded with AI, people are craving work that feels
-						genuine, meaningful, and impactful. Everything I create is rooted in human emotion,
-						intuition, and real craft rather than automation. Occasionally, I partner with clients
-						on brand and design work.
+						genuine and meaningful. Everything I create is rooted in human emotion, intuition, and
+						real craft rather than automation. Occasionally, I partner with clients on brand and
+						design work.
 					</div>
+					<!-- <div class="flex flex-row flex-wrap gap-2">
+					<a
+						href="mailto:apranthilaka@gmail.com,apranthilaka@outlook.com"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="w-auto rounded-md border bg-neutral-950 px-4 py-2 text-lg text-white"
+					>
+						Get in contact
+					</a>
+					<a
+						href="mailto:apranthilaka@gmail.com,apranthilaka@outlook.com"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="w-auto rounded-md border bg-neutral-950 px-4 py-2 text-lg text-white"
+					>
+						WhatsApp
+					</a>
+					<a
+						href="mailto:apranthilaka@gmail.com,apranthilaka@outlook.com"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="w-auto rounded-md border bg-neutral-950 px-4 py-2 text-lg text-white"
+					>
+						Telegram
+					</a>
+				</div> -->
 				</div>
 				<!-- Intro  -->
+				<!-- main links  -->
+				<div class=" flex h-auto w-full flex-row flex-wrap justify-start gap-5">
+					<a
+						href="mailto:apranthilaka@gmail.com,apranthilaka@outlook.com"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="flex items-center justify-center border-b border-neutral-300 text-[17px] leading-8 text-neutral-500 transition-all delay-100 hover:border-neutral-500 hover:text-neutral-950"
+					>
+						Get in contact
+					</a>
+
+					<a
+						href="https://x.com/aravinda_design"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="flex items-center justify-center border-b border-neutral-300 text-[17px] leading-8 text-neutral-500 transition-all delay-100 hover:border-neutral-500 hover:text-neutral-950"
+					>
+						WhatsApp
+					</a>
+
+					<a
+						href="https://x.com/aravinda_design"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="flex items-center justify-center border-b border-neutral-300 text-[17px] leading-8 text-neutral-500 transition-all delay-100 hover:border-neutral-500 hover:text-neutral-950"
+					>
+						Telegram
+					</a>
+					<a
+						href="https://x.com/aravinda_design"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="flex items-center justify-center border-b border-neutral-300 text-[17px] leading-8 text-neutral-500 transition-all delay-100 hover:border-neutral-500 hover:text-neutral-950"
+					>
+						Twitter/X
+					</a>
+				</div>
+				<!-- main links   -->
 			</div>
 		{/if}
 	</div>
