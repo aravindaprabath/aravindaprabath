@@ -114,52 +114,15 @@
 					</div>
 					<div class=" mt-2 font-figtree text-2xl leading-9 text-neutral-600">
 						A multidisciplinary archive spanning product design, brand identity, graphic design, and
-						photography.
+						photography. Client commissions sit alongside independent experiments, each approached
+						with the same level of craft and attention to detail. Filter by discipline below to
+						explore.
 					</div>
-					<!-- <div class=" italic">Product • Brand • Graphic Designer</div> -->
 				</div>
 				<!-- logo  -->
 
-				<!-- Intro  -->
-				<div class=" mb-10 flex w-full flex-col justify-start gap-5">
-					<div class=" text-xl leading-8 text-neutral-500">
-						<!-- Designing purposeful design systems, user interfaces, visual identities, and brand assets
-					for modern products and growing teams. Currently available for remote freelance, full-time
-					or contract collaborations.  -->
-
-						Client commissions sit alongside independent experiments—each approached with the same
-						level of craft and attention to detail. Filter by discipline below to explore.
-					</div>
-					<!-- <div class="flex flex-row flex-wrap gap-2">
-					<a
-						href="mailto:apranthilaka@gmail.com,apranthilaka@outlook.com"
-						target="_blank"
-						rel="noopener noreferrer"
-						class="w-auto rounded-md border bg-neutral-950 px-4 py-2 text-lg text-white"
-					>
-						Get in contact
-					</a>
-					<a
-						href="mailto:apranthilaka@gmail.com,apranthilaka@outlook.com"
-						target="_blank"
-						rel="noopener noreferrer"
-						class="w-auto rounded-md border bg-neutral-950 px-4 py-2 text-lg text-white"
-					>
-						WhatsApp
-					</a>
-					<a
-						href="mailto:apranthilaka@gmail.com,apranthilaka@outlook.com"
-						target="_blank"
-						rel="noopener noreferrer"
-						class="w-auto rounded-md border bg-neutral-950 px-4 py-2 text-lg text-white"
-					>
-						Telegram
-					</a>
-				</div> -->
-				</div>
-				<!-- Intro  -->
 				<!-- main links  -->
-				<div class=" flex h-auto w-full flex-row flex-wrap justify-start gap-5">
+				<div class=" mt-10 flex h-auto w-full flex-row flex-wrap justify-start gap-5">
 					<button
 						type="button"
 						onclick={() => (activeCategory = null)}
