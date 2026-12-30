@@ -102,7 +102,7 @@
 					<div class=" text-4xl font-bold text-neutral-950">Hey, I'm Aravinda</div>
 				</div>
 				<div class=" mt-2 font-figtree text-2xl leading-9 text-neutral-600">
-					Product (UI/UX) • Brand • Graphic • Photography
+					Product Design & Engineering (UI/UX) • Creative Thinking • Art
 				</div>
 				<!-- <div class=" italic">Product • Brand • Graphic Designer</div> -->
 			</div>
@@ -116,10 +116,11 @@
 					or contract collaborations.  -->
 
 					This is my design studio and creative playground, a space to explore, experiment, and
-					share ideas. In a digital world crowded with AI, people are craving work that feels
-					genuine and meaningful. Everything I create is rooted in human emotion, intuition, and
-					real craft rather than automation. Occasionally, I partner with clients on brand and
-					design work.
+					share ideas. I bridge product design, front-end engineering, and brand systems to build
+					digital experiences that feel genuinely human. In a landscape crowded with AI and
+					automated noise, I focus on what’s hardest to replace—analytical problem-solving, visual
+					craft, and original creative direction. Open to full-time roles and collaborative product
+					teams.
 				</div>
 				<!-- <div class="flex flex-row flex-wrap gap-2">
 					<a

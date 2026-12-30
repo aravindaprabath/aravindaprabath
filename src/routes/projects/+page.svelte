@@ -62,7 +62,7 @@
 		{
 			projectName: '05. Components',
 			projectCover: eyeCandyCover,
-			categories: ['Graphic Design', 'Photography'],
+			categories: ['Graphic Design', 'Photography', 'Article'],
 			description:
 				'I love designing and experimenting with app components. After years of bringing ideas to life in Figma, I moved to code to explore polished interactions, responsive layouts, and real-world behavior—then test the results here.',
 			projectUrl: '/projects/eyecandy'
@@ -79,7 +79,7 @@
 		{
 			projectName: '07. Canopy Metrics',
 			projectCover: canopymetricsCover,
-			categories: ['Product Design', 'Branding'],
+			categories: ['Product Design', 'Branding', 'Article'],
 			description:
 				'Canopy Metrics Designing an enterprise ESG reporting platform from the ground up to replace scattered supplier spreadsheets with automated emissions tracking and audit-ready compliance.',
 			projectUrl: '/projects/canopymetrics'
@@ -123,10 +123,9 @@
 						<div class=" text-4xl font-bold text-neutral-950">My Projects</div>
 					</div>
 					<div class=" mt-2 font-figtree text-2xl leading-9 text-neutral-600">
-						A multidisciplinary archive spanning product design, brand identity, graphic design, and
-						photography. Client commissions sit alongside independent experiments, each approached
-						with the same level of craft and attention to detail. Filter by discipline below to
-						explore.
+						A curated body of work across the design, engineering, and art spaces I actively work
+						in, pairing client commissions with independent builds. Each piece reflects structured
+						problem-solving, human judgment, and craft. Filter below to explore.
 					</div>
 				</div>
 				<!-- logo  -->
