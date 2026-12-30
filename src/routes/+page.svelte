@@ -101,7 +101,7 @@
 </div>
 
 <div class="flex flex-col items-center gap-10">
-	<div class="grid w-full grid-cols-[repeat(auto-fit,minmax(min(100%,500px),1fr))] gap-10">
+	<div class="grid w-full grid-cols-[repeat(auto-fill,minmax(min(100%,400px),1fr))] gap-10">
 		{#each projectList as project, index (project.projectName)}
 			<a
 				href={project.projectUrl}
