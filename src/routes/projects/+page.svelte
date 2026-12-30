@@ -14,8 +14,18 @@
 	import StackStoreCover from '#lib/assets/stackstore/stackstore1.png';
 	import StackStoreCover2 from '#lib/assets/stackstore/stackstore2.jpg';
 	import eyeCandyCover from '#lib/assets/eyeCandy/eyecandy1.jpg';
+	const creativeThinkingCover =
+		'https://images.unsplash.com/photo-1788715831360-ec4b46ced2fd?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 
 	let projectList = $state([
+		{
+			projectName: 'Creative Thinking',
+			projectCover: creativeThinkingCover,
+			categories: ['Article'],
+			description:
+				'Data from the World Economic Forum Future of Jobs Report 2027 shows why human creative thinking ranks right behind AI skills at the top of the global talent gap.',
+			projectUrl: '/projects/creativethinking'
+		},
 		{
 			projectName: '01. Northbeam Pay',
 			projectCover: northbeamPayCover,
@@ -133,6 +143,18 @@
 							: 'text-neutral-500 hover:text-neutral-950'}"
 					>
 						All Projects
+					</button>
+
+					<button
+						type="button"
+						onclick={() => (activeCategory = activeCategory === 'Article' ? null : 'Article')}
+						aria-pressed={activeCategory === 'Article'}
+						class=" flex h-11 cursor-pointer items-center justify-center text-[17px] leading-8 transition-all delay-100 {activeCategory ===
+						'Article'
+							? 'border-b border-neutral-800 text-neutral-950'
+							: 'text-neutral-500 hover:text-neutral-950'}"
+					>
+						Article
 					</button>
 
 					<button

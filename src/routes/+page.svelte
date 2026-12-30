@@ -7,7 +7,8 @@
 	$effect(() => {
 		show = true;
 	});
-
+	const creativeThinkingCover =
+		'https://images.unsplash.com/photo-1788715831360-ec4b46ced2fd?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 	const northbeamPayCover =
 		'https://images.unsplash.com/photo-1514066558159-fc8c737ef259?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 	const canopymetricsCover =
@@ -20,6 +21,13 @@
 		'https://images.unsplash.com/photo-1720029204991-0cfe71d296b9?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 
 	let projectList = $state([
+		{
+			projectName: 'Creative Thinking',
+			projectCover: creativeThinkingCover,
+			description: 'Why Creative Thinking Is Still the Hardest Skill to Hire in the AI Era',
+			projectUrl: '/projects/creativethinking'
+		},
+
 		{
 			projectName: 'Solstice',
 			projectCover: northbeamPayCover,
