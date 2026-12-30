@@ -82,89 +82,20 @@
 				<div class=" mt-2 font-figtree text-2xl leading-9 text-neutral-600">
 					Product Design & Engineering (UI/UX) • Creative Thinking • Art
 				</div>
-				<!-- <div class=" italic">Product • Brand • Graphic Designer</div> -->
 			</div>
 			<!-- logo  -->
 
 			<!-- Intro  -->
 			<div class=" mb-10 flex w-full flex-col justify-start gap-5">
 				<div class=" text-xl leading-8 text-neutral-500">
-					<!-- Designing purposeful design systems, user interfaces, visual identities, and brand assets
-					for modern products and growing teams. Currently available for remote freelance, full-time
-					or contract collaborations.  -->
-
 					This is my design studio and creative playground, a space to explore, experiment, and
 					share ideas. I bridge product design, front-end engineering, and brand systems to build
 					digital experiences that feel genuinely human. In a landscape crowded with AI and
 					automated noise, I focus on what’s hardest to replace—analytical problem-solving, visual
 					craft, and original creative direction. Open to full-time positions and collaborations.
 				</div>
-				<!-- <div class="flex flex-row flex-wrap gap-2">
-					<a
-						href="mailto:apranthilaka@gmail.com,apranthilaka@outlook.com"
-						target="_blank"
-						rel="noopener noreferrer"
-						class="w-auto rounded-md border bg-neutral-950 px-4 py-2 text-lg text-white"
-					>
-						Get in contact
-					</a>
-					<a
-						href="mailto:apranthilaka@gmail.com,apranthilaka@outlook.com"
-						target="_blank"
-						rel="noopener noreferrer"
-						class="w-auto rounded-md border bg-neutral-950 px-4 py-2 text-lg text-white"
-					>
-						WhatsApp
-					</a>
-					<a
-						href="mailto:apranthilaka@gmail.com,apranthilaka@outlook.com"
-						target="_blank"
-						rel="noopener noreferrer"
-						class="w-auto rounded-md border bg-neutral-950 px-4 py-2 text-lg text-white"
-					>
-						Telegram
-					</a>
-				</div> -->
 			</div>
 			<!-- Intro  -->
-			<!-- main links  -->
-			<!-- <div class=" flex h-auto w-full flex-row flex-wrap justify-start gap-5">
-				<a
-					href="mailto:apranthilaka@gmail.com,apranthilaka@outlook.com"
-					target="_blank"
-					rel="noopener noreferrer"
-					class="flex items-center justify-center border-b border-neutral-300 text-[17px] leading-8 text-neutral-500 transition-all delay-100 hover:border-neutral-500 hover:text-neutral-950"
-				>
-					Get in contact
-				</a>
-
-				<a
-					href="https://x.com/aravinda_design"
-					target="_blank"
-					rel="noopener noreferrer"
-					class="flex items-center justify-center border-b border-neutral-300 text-[17px] leading-8 text-neutral-500 transition-all delay-100 hover:border-neutral-500 hover:text-neutral-950"
-				>
-					WhatsApp
-				</a>
-
-				<a
-					href="https://x.com/aravinda_design"
-					target="_blank"
-					rel="noopener noreferrer"
-					class="flex items-center justify-center border-b border-neutral-300 text-[17px] leading-8 text-neutral-500 transition-all delay-100 hover:border-neutral-500 hover:text-neutral-950"
-				>
-					Telegram
-				</a>
-				<a
-					href="https://x.com/aravinda_design"
-					target="_blank"
-					rel="noopener noreferrer"
-					class="flex items-center justify-center border-b border-neutral-300 text-[17px] leading-8 text-neutral-500 transition-all delay-100 hover:border-neutral-500 hover:text-neutral-950"
-				>
-					Twitter/X
-				</a>
-			</div> -->
-			<!-- main links   -->
 		</div>
 	{/if}
 </div>

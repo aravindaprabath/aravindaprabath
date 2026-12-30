@@ -53,7 +53,7 @@
 			description:
 				'Redesigning a small-business payments platform to replace fragmented screens with clear transaction feedback, reliable document uploads, and trustworthy revenue data.',
 			projectUrl: '/projects/northbeampay',
-			categories: ['Product Design']
+			categories: ['Product Design', 'Article']
 		},
 
 		{
@@ -78,7 +78,7 @@
 			description:
 				'A tactile publication and digital archive celebrating everyday landscapes through photography, interviews, maps, and experimental layouts.',
 			projectUrl: '/projects/stackstore',
-			categories: ['Product Design', 'Branding']
+			categories: ['Product Design', 'Branding', 'Article']
 		},
 		{
 			projectName: 'Eye Candy',
