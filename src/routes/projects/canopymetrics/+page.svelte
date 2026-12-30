@@ -16,29 +16,33 @@
 {#if show}
 	<main
 		in:fly={{ y: 20, duration: 700 }}
-		class="flex w-full max-w-[1400px] flex-col items-start justify-start gap-25 p-10"
+		class="mb-10 flex w-full flex-col items-start justify-start gap-25"
 	>
-		<Heading
-			heading="Canopy Metrics"
-			content="Canopy Metrics Designing an enterprise ESG reporting platform from the ground up to replace scattered supplier spreadsheets with automated emissions tracking and audit-ready compliance.
-"
-		/>
+		<div class="pt-30">
+			<Heading
+				heading="Canopy Metrics"
+				content="Canopy Metrics Designing an enterprise ESG reporting platform from the ground up to replace scattered supplier spreadsheets with automated emissions tracking and audit-ready compliance."
+			/>
+		</div>
 
 		<Title
 			title="The Context"
 			content="Canopy Metrics is a cloud sustainability and ESG compliance platform built for global mid-market manufacturers managing complex supply chains. Over 16 weeks, I led the end-to-end product design of the platform from zero to one—defining the core architecture, data ingestion flows, carbon calculation workspaces, and executive audit dashboards—to help sustainability teams meet strict international disclosure standards without relying on external consultants."
 		/>
-		<div
-			class=" transition- flex aspect-4/3 w-full flex-col gap-3 overflow-hidden rounded-2xl bg-white transition-all duration-300 hover:scale-[1.09] dark:border-zinc-700 dark:bg-zinc-800"
-			in:fly={{ y: 20, duration: 700, delay: 300 }}
-		>
-			<div>
-				<img src={canopymetrics1} alt="Neon Loom project preview" />
+
+		<div class="flex w-full flex-col" in:fly={{ y: 20, duration: 700, delay: 300 }}>
+			<div class=" w-full overflow-hidden">
+				<img
+					class="h-full w-full object-cover object-center transition-transform duration-300 hover:scale-[1.008]"
+					src={canopymetrics1}
+					alt="Neon Loom project preview"
+				/>
 			</div>
-			<div class="h-5 text-sm italic">
+			<!-- <div class="mt-2 h-3 text-neutral-500 italic">
 				Exploration 01 — Testing card surfaces, typographic contrast, and functional status accents
-			</div>
+			</div> -->
 		</div>
+
 		<Title
 			title="The Problems"
 			content="Before Canopy Metrics, sustainability managers were forced to compile annual ESG reports using massive, error-prone spreadsheets and disconnected email chains. Shadowing 12 ESG directors and analyzing existing regulatory workflows revealed three major challenges: raw utility and supplier data arrived in incompatible formats with no standardized validation, complex Scope 3 emissions calculations felt like an opaque black box that eroded stakeholder trust, and compliance officers had no central way to track which regional facilities were delaying final audit sign-offs.
@@ -55,16 +59,17 @@
 			content="I built the entire product experience from the ground up using a scalable, modular design system tailored for dense environmental data. First, I designed a guided Data Ingestion Hub that automatically detects missing utility bills and walks suppliers through fixing formatting errors upon upload. Second, I created an interactive Emissions Breakdown Explorer where analysts can click any carbon total to inspect raw activity logs, conversion formulas, and regional benchmarks. Third, I built an Audit Readiness Portal that compiles verified metrics, supporting evidence, and timestamped executive sign-offs into one-click regulatory exports."
 		/>
 
-		<div
-			class=" transition- flex aspect-4/3 w-full flex-col gap-3 overflow-hidden rounded-2xl bg-white transition-all duration-300 hover:scale-[1.09] dark:border-zinc-700 dark:bg-zinc-800"
-			in:fly={{ y: 20, duration: 700, delay: 300 }}
-		>
-			<div>
-				<img src={canopymetrics2} alt="Neon Loom project preview" />
+		<div class="flex w-full flex-col" in:fly={{ y: 20, duration: 700, delay: 300 }}>
+			<div class=" w-full overflow-hidden">
+				<img
+					class="h-full w-full object-cover object-center transition-transform duration-300 hover:scale-[1.008]"
+					src={canopymetrics2}
+					alt="Neon Loom project preview"
+				/>
 			</div>
-			<div class="h-5 text-sm italic">
+			<!-- <div class="mt-2 h-3 text-neutral-500 italic">
 				Exploration 01 — Testing card surfaces, typographic contrast, and functional status accents
-			</div>
+			</div> -->
 		</div>
 
 		<Title

@@ -30,7 +30,7 @@
 		/>
 
 		<div class="flex w-full flex-col" in:fly={{ y: 20, duration: 700, delay: 300 }}>
-			<div class="aspect-video w-full overflow-hidden">
+			<div class=" w-full overflow-hidden">
 				<img
 					class="h-full w-full object-cover object-center transition-transform duration-300 hover:scale-[1.008]"
 					src={northbeampay2}

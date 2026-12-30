@@ -10,13 +10,13 @@
 	const creativeThinkingCover =
 		'https://images.unsplash.com/photo-1788715831360-ec4b46ced2fd?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 	const northbeamPayCover =
-		'https://images.unsplash.com/photo-1514066558159-fc8c737ef259?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+		'https://images.unsplash.com/photo-1571867424488-4565932edb41?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 	const canopymetricsCover =
-		'https://images.unsplash.com/photo-1496346181985-c973038ae99d?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+		'https://images.unsplash.com/photo-1756218976873-faa7b8636f2e?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 	const vanguardFinancialCover =
-		'https://images.unsplash.com/photo-1785429756307-764a3f29ae82?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+		'https://images.unsplash.com/photo-1757207445614-d1e12b8f753e?q=80&w=2596&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 	const StackStoreCover =
-		'https://images.unsplash.com/photo-1760530615627-c7b1d14ec740?q=80&w=2508&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+		'https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?q=80&w=2400&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 	const eyeCandyCover =
 		'https://images.unsplash.com/photo-1720029204991-0cfe71d296b9?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 
@@ -29,62 +29,40 @@
 		},
 
 		{
-			projectName: 'Solstice',
+			projectName: 'Clearpath for Northbeam Pay',
 			projectCover: northbeamPayCover,
 			description:
-				'A vibrant visual identity and editorial system for a culture-forward creative festival, balancing bold typography with a warm, sunlit palette.',
+				'Redesigning a small-business payments platform to replace fragmented screens with clear transaction feedback, reliable document uploads, and trustworthy revenue data.',
 			projectUrl: '/projects/northbeampay'
 		},
 
 		{
-			projectName: 'Wild Common',
+			projectName: 'Canopy Metrics',
 			projectCover: canopymetricsCover,
 			description:
-				'A nature-led brand world for an independent goods company, built through organic forms, expressive print, and considered packaging.',
-			projectUrl: '/canopymetrics'
+				'Canopy Metrics Designing an enterprise ESG reporting platform from the ground up to replace scattered supplier spreadsheets with automated emissions tracking and audit-ready compliance.',
+			projectUrl: '/projects/canopymetrics'
 		},
 		{
-			projectName: 'Good Measure',
+			projectName: 'Vanguard Financial',
 			projectCover: vanguardFinancialCover,
 			description:
-				'A playful identity and campaign for a modern craft spirits studio, pairing rich illustration with a precise, collectible design language.',
-			projectUrl: '/vanguardfinancial'
+				'Vanguard Financial Systems (VFS) for Aether Treasury Redesigning an enterprise treasury platform to replace manual spreadsheets with real-time cash tracking and automated currency hedging.',
+			projectUrl: '/projects/vanguardfinancial'
 		},
 		{
-			projectName: 'Field Notes',
+			projectName: 'Stack Store',
 			projectCover: StackStoreCover,
 			description:
 				'A tactile publication and digital archive celebrating everyday landscapes through photography, interviews, maps, and experimental layouts.',
-			projectUrl: '/stackstore'
+			projectUrl: '/projects/stackstore'
 		},
 		{
-			projectName: 'Kinetica',
+			projectName: 'Eye Candy',
 			projectCover: eyeCandyCover,
 			description:
 				'A motion-led identity for an independent design studio, exploring rhythm, transformation, and bright geometric forms across digital and print.',
-			projectUrl: '/eyecandy'
-		},
-		{
-			projectName: 'Sunday Service',
-			projectCover: northbeamPayCover,
-			description:
-				'A relaxed hospitality brand and launch campaign rooted in long lunches, local makers, expressive menus, and sun-drenched moments.',
-			projectUrl: '/northbeampay'
-		},
-
-		{
-			projectName: 'The Green Room',
-			projectCover: canopymetricsCover,
-			description:
-				'A bold brand refresh for a community arts space, translating its creative energy into a flexible sign system and an inviting digital experience.',
-			projectUrl: './canopymetrics'
-		},
-		{
-			projectName: 'Odd Objects',
-			projectCover: vanguardFinancialCover,
-			description:
-				'A whimsical art direction project celebrating curious objects, unconventional materials, and the visual stories hidden in ordinary things.',
-			projectUrl: './vanguardfinancial'
+			projectUrl: '/projects/eyecandy'
 		}
 	]);
 </script>

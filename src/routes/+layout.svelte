@@ -28,7 +28,7 @@
 		class=" fixed z-50 flex h-25 w-full max-w-[1920px] shrink-0 flex-col items-start justify-center bg-white px-5 text-sm sm:flex-row sm:items-center sm:justify-between"
 	>
 		<div class="flex flex-row items-center gap-4">
-			<a class="font-yesteryear text-3xl sm:text-4xl" href="/"> Aravinda </a>
+			<a class=" font-tlsans text-3xl font-bold sm:text-3xl" href="/"> Aravinda </a>
 		</div>
 
 		<div class="flex flex-row flex-wrap items-center gap-5 text-base">
