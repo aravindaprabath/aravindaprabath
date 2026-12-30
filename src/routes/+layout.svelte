@@ -58,7 +58,7 @@
 				class="flex items-center justify-center border-b border-white text-[17px] leading-8 text-neutral-500 transition-all delay-50 hover:border-neutral-500 hover:text-neutral-950"
 				href="https://dribbble.com/aravinda"
 			>
-				Dribbble
+				Visuals
 			</a>
 		</div>
 	</header>

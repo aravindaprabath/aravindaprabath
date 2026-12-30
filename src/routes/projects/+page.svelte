@@ -27,17 +27,17 @@
 	});
 
 	const creativeThinkingCover =
-		'https://images.unsplash.com/photo-1788715831360-ec4b46ced2fd?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+		'https://images.unsplash.com/vector-1751377728946-f6c04a2b836b?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 	const northbeamPayCover =
-		'https://images.unsplash.com/photo-1571867424488-4565932edb41?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+		'https://images.unsplash.com/vector-1753382303820-ed001a70cb0b?q=80&w=2728&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 	const canopymetricsCover =
-		'https://images.unsplash.com/photo-1756218976873-faa7b8636f2e?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+		'https://images.unsplash.com/vector-1787342975759-e382e07f6059?q=80&w=2674&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 	const vanguardFinancialCover =
-		'https://images.unsplash.com/photo-1757207445614-d1e12b8f753e?q=80&w=2596&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+		'https://images.unsplash.com/vector-1776173941949-9c53d6fc1598?q=80&w=2666&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 	const StackStoreCover =
-		'https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?q=80&w=2400&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+		'https://images.unsplash.com/vector-1753356351217-c664c4cf56d3?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 	const eyeCandyCover =
-		'https://images.unsplash.com/photo-1720029204991-0cfe71d296b9?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+		'https://images.unsplash.com/vector-1747654045681-e8077a3e50bd?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 
 	let projectList = $state([
 		{

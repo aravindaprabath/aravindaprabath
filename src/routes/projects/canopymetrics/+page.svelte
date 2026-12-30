@@ -19,6 +19,14 @@
 		class="mb-10 flex w-full flex-col items-start justify-start gap-25"
 	>
 		<div class="pt-30">
+			<!-- <div class="mb-5 flex flex-row gap-3 text-neutral-600">
+				<p class=" items-center justify-center rounded-full border border-neutral-400 px-4 py-1">
+					Product Design
+				</p>
+				<p class=" items-center justify-center rounded-full border border-neutral-400 px-4 py-1">
+					Creative Thinking
+				</p>
+			</div> -->
 			<Heading
 				heading="Canopy Metrics"
 				content="Canopy Metrics Designing an enterprise ESG reporting platform from the ground up to replace scattered supplier spreadsheets with automated emissions tracking and audit-ready compliance."
