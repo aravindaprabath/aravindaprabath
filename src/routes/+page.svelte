@@ -22,7 +22,7 @@
 
 	let projectList = $state([
 		{
-			projectName: 'Creative Thinking',
+			projectName: 'Creative Thinking - Article',
 			projectCover: creativeThinkingCover,
 			description: 'Why Creative Thinking Is Still the Hardest Skill to Hire in the AI Era',
 			projectUrl: '/projects/creativethinking'
@@ -61,7 +61,7 @@
 			projectName: 'Eye Candy',
 			projectCover: eyeCandyCover,
 			description:
-				'A motion-led identity for an independent design studio, exploring rhythm, transformation, and bright geometric forms across digital and print.',
+				'I love designing and experimenting with app components. After years of bringing ideas to life in Figma, I moved to code to explore polished interactions, responsive layouts, and real-world behavior—then test the results here.',
 			projectUrl: '/projects/eyecandy'
 		}
 	]);
@@ -97,8 +97,7 @@
 					share ideas. I bridge product design, front-end engineering, and brand systems to build
 					digital experiences that feel genuinely human. In a landscape crowded with AI and
 					automated noise, I focus on what’s hardest to replace—analytical problem-solving, visual
-					craft, and original creative direction. Open to full-time roles and collaborative product
-					teams.
+					craft, and original creative direction. Open to full-time positions and collaborations.
 				</div>
 				<!-- <div class="flex flex-row flex-wrap gap-2">
 					<a

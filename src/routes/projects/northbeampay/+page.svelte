@@ -37,9 +37,6 @@
 					alt="Neon Loom project preview"
 				/>
 			</div>
-			<!-- <div class="mt-2 h-3 text-neutral-500 italic">
-				Exploration 01 — Testing card surfaces, typographic contrast, and functional status accents
-			</div> -->
 		</div>
 
 		<Title
@@ -52,7 +49,7 @@
 			content="Guided by four core principles—saying what happened in plain words, always showing progress, giving every card a single job, and prioritizing calm over cleverness—I structured the redesign around immediate proof and built-in error recovery. Rather than treating the project as five disconnected screens, I planned a unified user journey from sign-in to a downloadable receipt where failed uploads or payments explain what went wrong and offer a clear path forward instead of a dead end."
 		/>
 
-		<div class="flex w-full flex-col" in:fly={{ y: 20, duration: 700, delay: 300 }}>
+		<!-- <div class="flex w-full flex-col" in:fly={{ y: 20, duration: 700, delay: 300 }}>
 			<div class=" grid w-full grid-cols-[repeat(auto-fit,minmax(min(100%,500px),1fr))] gap-10">
 				<div class="aspect-4/5 w-full overflow-hidden">
 					<img
@@ -70,10 +67,8 @@
 					/>
 				</div>
 			</div>
-			<!-- <div class=" text-neutral-500 italic">
-				Exploration 01 — Testing card surfaces, typographic contrast, and functional status accents
-			</div> -->
-		</div>
+
+		</div> -->
 
 		<Title
 			title="What I Redesigned"
@@ -85,7 +80,7 @@
 			content="Within eight weeks of launch, the redesign met or exceeded every target established at the start of the project. Payment-related support tickets dropped by 38%, onboarding completion jumped from 54% to 79%, first-attempt document upload success rose from 71% to 93%, and dashboard comprehension improved from 58% to 84%—even eliminating the need for support agents to use a separate lookup tool to check order statuses."
 		/>
 
-		<div class="flex w-full flex-col" in:fly={{ y: 20, duration: 700, delay: 300 }}>
+		<!-- <div class="flex w-full flex-col" in:fly={{ y: 20, duration: 700, delay: 300 }}>
 			<div class=" grid w-full grid-cols-[repeat(auto-fit,minmax(min(100%,500px),1fr))] gap-10">
 				<div class="aspect-2/3 w-full overflow-hidden">
 					<img
@@ -111,10 +106,8 @@
 					/>
 				</div>
 			</div>
-			<!-- <div class="mt-2 h-3 text-neutral-500 italic">
-				Exploration 01 — Testing card surfaces, typographic contrast, and functional status accents
-			</div> -->
-		</div>
+
+		</div> -->
 
 		<Title
 			title="First Design Ideas"

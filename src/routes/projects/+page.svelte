@@ -8,97 +8,67 @@
 		show = true;
 	});
 
-	import northbeamPayCover from '#lib/assets/northbeampay/northbeampay1.png';
-	import canopymetricsCover from '#lib/assets/canopymetrics/canopymetrics1.png';
-	import vanguardFinancialCover from '#lib/assets/vanguardfinancial/vanguardvinancial1.png';
-	import StackStoreCover from '#lib/assets/stackstore/stackstore1.png';
-	import StackStoreCover2 from '#lib/assets/stackstore/stackstore2.jpg';
-	import eyeCandyCover from '#lib/assets/eyeCandy/eyecandy1.jpg';
 	const creativeThinkingCover =
 		'https://images.unsplash.com/photo-1788715831360-ec4b46ced2fd?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+	const northbeamPayCover =
+		'https://images.unsplash.com/photo-1571867424488-4565932edb41?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+	const canopymetricsCover =
+		'https://images.unsplash.com/photo-1756218976873-faa7b8636f2e?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+	const vanguardFinancialCover =
+		'https://images.unsplash.com/photo-1757207445614-d1e12b8f753e?q=80&w=2596&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+	const StackStoreCover =
+		'https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?q=80&w=2400&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+	const eyeCandyCover =
+		'https://images.unsplash.com/photo-1720029204991-0cfe71d296b9?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 
 	let projectList = $state([
 		{
 			projectName: 'Creative Thinking',
 			projectCover: creativeThinkingCover,
-			categories: ['Article'],
-			description:
-				'Data from the World Economic Forum Future of Jobs Report 2027 shows why human creative thinking ranks right behind AI skills at the top of the global talent gap.',
+			categories: ['Article', 'Design Thinking'],
+			description: 'Why Creative Thinking Is Still the Hardest Skill to Hire in the AI Era',
 			projectUrl: '/projects/creativethinking'
 		},
 		{
-			projectName: '01. Northbeam Pay',
+			projectName: 'Clearpath for Northbeam Pay',
 			projectCover: northbeamPayCover,
-			categories: ['Product Design', 'Branding', 'Photography'],
 			description:
-				'Clearpath for Northbeam Pay Redesigning a small-business payments platform to replace fragmented screens with clear transaction feedback, reliable document uploads, and trustworthy revenue data.',
-			projectUrl: '/projects/northbeampay'
+				'Redesigning a small-business payments platform to replace fragmented screens with clear transaction feedback, reliable document uploads, and trustworthy revenue data.',
+			projectUrl: '/projects/northbeampay',
+			categories: ['Product Design']
 		},
 
 		{
-			projectName: '02. Canopy Metrics',
+			projectName: 'Canopy Metrics',
 			projectCover: canopymetricsCover,
-			categories: ['Product Design', 'Branding', 'Photography'],
 			description:
 				'Canopy Metrics Designing an enterprise ESG reporting platform from the ground up to replace scattered supplier spreadsheets with automated emissions tracking and audit-ready compliance.',
-			projectUrl: '/projects/canopymetrics'
+			projectUrl: '/projects/canopymetrics',
+			categories: ['Product Design']
 		},
 		{
-			projectName: '03. Vanguard Financial',
+			projectName: 'Vanguard Financial',
 			projectCover: vanguardFinancialCover,
-			categories: ['Product Design', 'Branding'],
 			description:
 				'Vanguard Financial Systems (VFS) for Aether Treasury Redesigning an enterprise treasury platform to replace manual spreadsheets with real-time cash tracking and automated currency hedging.',
-			projectUrl: '/projects/vanguardfinancial'
+			projectUrl: '/projects/vanguardfinancial',
+			categories: ['Product Design', 'Branding']
 		},
 		{
-			projectName: '04. StackStore',
+			projectName: 'Stack Store',
 			projectCover: StackStoreCover,
-			categories: ['Product Design', 'Branding', 'Graphic Design'],
 			description:
-				'StackStore UX Revamp As part of a recent UX initiative, I collaborated with a local e-commerce platform to audit the existing experience and solve critical usability bottlenecks. This case study highlights key friction points discovered during the audit and details the targeted design solutions implemented to optimize the overall user journey.',
-			projectUrl: '/projects/stackstore'
+				'A tactile publication and digital archive celebrating everyday landscapes through photography, interviews, maps, and experimental layouts.',
+			projectUrl: '/projects/stackstore',
+			categories: ['Product Design', 'Branding']
 		},
 		{
-			projectName: '05. Components',
+			projectName: 'Eye Candy',
 			projectCover: eyeCandyCover,
-			categories: ['Graphic Design', 'Photography', 'Article'],
 			description:
 				'I love designing and experimenting with app components. After years of bringing ideas to life in Figma, I moved to code to explore polished interactions, responsive layouts, and real-world behavior—then test the results here.',
-			projectUrl: '/projects/eyecandy'
-		},
-		{
-			projectName: '06. Northbeam Pay',
-			projectCover: northbeamPayCover,
-			categories: ['Product Design', 'Branding'],
-			description:
-				'Clearpath for Northbeam Pay Redesigning a small-business payments platform to replace fragmented screens with clear transaction feedback, reliable document uploads, and trustworthy revenue data.',
-			projectUrl: '/projects/northbeampay'
-		},
-
-		{
-			projectName: '07. Canopy Metrics',
-			projectCover: canopymetricsCover,
-			categories: ['Product Design', 'Branding', 'Article'],
-			description:
-				'Canopy Metrics Designing an enterprise ESG reporting platform from the ground up to replace scattered supplier spreadsheets with automated emissions tracking and audit-ready compliance.',
-			projectUrl: '/projects/canopymetrics'
-		},
-		{
-			projectName: '08. Vanguard Financial',
-			projectCover: vanguardFinancialCover,
-			categories: ['Product Design', 'Branding'],
-			description:
-				'Vanguard Financial Systems (VFS) for Aether Treasury Redesigning an enterprise treasury platform to replace manual spreadsheets with real-time cash tracking and automated currency hedging.',
-			projectUrl: '/projects/vanguardfinancial'
-		},
-		{
-			projectName: '09. StackStore',
-			projectCover: StackStoreCover2,
-			categories: ['Product Design', 'Branding', 'Graphic Design'],
-			description:
-				'StackStore UX Revamp As part of a recent UX initiative, I collaborated with a local e-commerce platform to audit the existing experience and solve critical usability bottlenecks. This case study highlights key friction points discovered during the audit and details the targeted design solutions implemented to optimize the overall user journey.',
-			projectUrl: '/projects/stackstore'
+			projectUrl: '/projects/eyecandy',
+			categories: ['Design Thinking']
 		}
 	]);
 
@@ -153,7 +123,7 @@
 							? 'border-b border-neutral-800 text-neutral-950'
 							: 'text-neutral-500 hover:text-neutral-950'}"
 					>
-						Article
+						Articles
 					</button>
 
 					<button
@@ -184,26 +154,14 @@
 					<button
 						type="button"
 						onclick={() =>
-							(activeCategory = activeCategory === 'Graphic Design' ? null : 'Graphic Design')}
-						aria-pressed={activeCategory === 'Graphic Design'}
+							(activeCategory = activeCategory === 'Design Thinking' ? null : 'Design Thinking')}
+						aria-pressed={activeCategory === 'Design Thinking'}
 						class="flex h-11 cursor-pointer items-center justify-center text-[17px] leading-8 transition-all delay-100 {activeCategory ===
-						'Graphic Design'
+						'Design Thinking'
 							? 'border-b border-neutral-800 text-neutral-950'
 							: 'text-neutral-500 hover:text-neutral-950'}"
 					>
-						Graphic Design
-					</button>
-					<button
-						type="button"
-						onclick={() =>
-							(activeCategory = activeCategory === 'Photography' ? null : 'Photography')}
-						aria-pressed={activeCategory === 'Photography'}
-						class="flex h-11 cursor-pointer items-center justify-center text-[17px] leading-8 transition-all delay-100 {activeCategory ===
-						'Photography'
-							? 'border-b border-neutral-800 text-neutral-950'
-							: 'text-neutral-500 hover:text-neutral-950'}"
-					>
-						Photography
+						Design Thinking
 					</button>
 				</div>
 				<!-- main links   -->
