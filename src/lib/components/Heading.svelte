@@ -1,5 +1,5 @@
 <script>
-	let { heading, content } = $props();
+	let { heading, content = undefined } = $props();
 </script>
 
 <div class="w-full max-w-[1000px]">
@@ -7,7 +7,9 @@
 		{heading}
 	</p>
 
-	<p class="mt-4 font-figtree text-2xl leading-9 text-neutral-600">
-		{content}
-	</p>
+	{#if content}
+		<p class="mt-4 font-figtree text-2xl leading-9 text-neutral-600">
+			{content}
+		</p>
+	{/if}
 </div>

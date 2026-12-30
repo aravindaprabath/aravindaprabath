@@ -18,7 +18,7 @@
 	const StackStoreCover =
 		'https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?q=80&w=2400&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 	const eyeCandyCover =
-		'https://images.unsplash.com/photo-1720029204991-0cfe71d296b9?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+		'https://images.unsplash.com/photo-1675792125124-1a96d6812d6c?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 
 	let projectList = $state([
 		{

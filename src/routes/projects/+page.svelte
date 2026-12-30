@@ -1,11 +1,29 @@
 <script>
 	import { fly } from 'svelte/transition';
+	import { onMount } from 'svelte';
 
 	let show = $state(false);
 	let activeCategory = $state(null);
+	let filterInitialized = $state(false);
+
+	onMount(() => {
+		const savedCategory = sessionStorage.getItem('projects-active-category');
+		activeCategory = savedCategory || null;
+		filterInitialized = true;
+	});
 
 	$effect(() => {
 		show = true;
+	});
+
+	$effect(() => {
+		if (filterInitialized) {
+			if (activeCategory) {
+				sessionStorage.setItem('projects-active-category', activeCategory);
+			} else {
+				sessionStorage.removeItem('projects-active-category');
+			}
+		}
 	});
 
 	const creativeThinkingCover =

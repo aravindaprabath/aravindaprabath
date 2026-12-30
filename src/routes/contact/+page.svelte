@@ -21,21 +21,23 @@
 		<div class="pt-30">
 			<Heading
 				heading="Lets build something meaningfull"
-				content=" Open to full-time positions and collaborations."
+				// content=" Open to full-time positions and collaborations."
 			/>
-			<div class=" mt-5 flex h-auto w-full flex-row flex-wrap justify-start gap-2">
-				<div>
-					<a
-						target="_blank"
-						class=" text-[22px] leading-8 text-neutral-500 hover:underline"
-						href="mailto:apranthilaka@gmail.com"
-					>
-						apranthilaka@gmail.com
-					</a>
-				</div>
+			<div class=" mt-10 flex h-auto w-full flex-col flex-wrap justify-start gap-2">
+				<div class="flex flex-row gap-5">
+					<div>
+						<a
+							target="_blank"
+							class=" text-[22px] leading-8 text-neutral-500 hover:underline"
+							href="mailto:apranthilaka@gmail.com"
+						>
+							apranthilaka@gmail.com
+						</a>
+					</div>
 
-				<div class="  flex h-auto w-full flex-row flex-wrap justify-start gap-5">
-					<div class=" text-xl leading-8 text-neutral-500">Phone - +94 (0)777 499 801</div>
+					<div class="  flex h-auto w-full flex-row flex-wrap justify-start gap-5">
+						<div class=" text-xl leading-8 text-neutral-500">Phone - +94 (0)777 499 801</div>
+					</div>
 				</div>
 
 				<div class="flex flex-row flex-wrap gap-2 sm:gap-5">
@@ -93,7 +95,7 @@
 		</div>
 
 		<div class="flex w-full flex-col" in:fly={{ y: 20, duration: 700, delay: 300 }}>
-			<div class=" w-full overflow-hidden">
+			<div class=" aspect-video w-full overflow-hidden">
 				<img
 					class="h-full w-full object-cover object-center transition-transform duration-300 hover:scale-[1.008]"
 					src={northbeampay2}
