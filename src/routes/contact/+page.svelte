@@ -42,7 +42,7 @@
 					<div>
 						<a
 							target="_blank"
-							class=" text-xl leading-8 text-neutral-500 hover:underline"
+							class=" flex h-9 text-xl leading-8 text-neutral-500 hover:border-b hover:border-neutral-500"
 							href="https://www.linkedin.com/in/aravindaprabath/"
 						>
 							Linkedin
@@ -50,7 +50,7 @@
 					</div>
 
 					<a
-						class=" text-xl leading-8 text-neutral-500 hover:underline"
+						class=" flex h-9 text-xl leading-8 text-neutral-500 hover:border-b hover:border-neutral-500"
 						href="https://wa.me"
 						target="_blank"
 						rel="noopener noreferrer"
@@ -60,7 +60,7 @@
 
 					<div>
 						<a
-							class=" text-xl leading-8 text-neutral-500 hover:underline"
+							class=" flex h-9 text-xl leading-8 text-neutral-500 hover:border-b hover:border-neutral-500"
 							href="https://t.me/aravindaprabath"
 							target="_blank"
 							rel="noopener noreferrer"
@@ -72,7 +72,7 @@
 					<div>
 						<a
 							target="_blank"
-							class=" text-xl leading-8 text-neutral-500 hover:underline"
+							class=" flex h-9 text-xl leading-8 text-neutral-500 hover:border-b hover:border-neutral-500"
 							href="https://x.com/aravinda_work"
 						>
 							Twitter/X
@@ -82,7 +82,7 @@
 					<div>
 						<a
 							target="_blank"
-							class=" text-xl leading-8 text-neutral-500 hover:underline"
+							class=" flex h-9 text-xl leading-8 text-neutral-500 hover:border-b hover:border-neutral-500"
 							href="https://www.instagram.com/aravinda_work/"
 						>
 							Instagram

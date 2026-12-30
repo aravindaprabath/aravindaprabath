@@ -25,7 +25,7 @@
 		{
 			projectName: 'Creative Thinking',
 			projectCover: creativeThinkingCover,
-			categories: ['Article', 'Design Thinking'],
+			categories: ['Article', 'Creative Thinking'],
 			description: 'Why Creative Thinking Is Still the Hardest Skill to Hire in the AI Era',
 			projectUrl: '/projects/creativethinking'
 		},
@@ -68,7 +68,7 @@
 			description:
 				'I love designing and experimenting with app components. After years of bringing ideas to life in Figma, I moved to code to explore polished interactions, responsive layouts, and real-world behavior—then test the results here.',
 			projectUrl: '/projects/eyecandy',
-			categories: ['Design Thinking']
+			categories: ['Creative Thinking']
 		}
 	]);
 
@@ -154,14 +154,15 @@
 					<button
 						type="button"
 						onclick={() =>
-							(activeCategory = activeCategory === 'Design Thinking' ? null : 'Design Thinking')}
-						aria-pressed={activeCategory === 'Design Thinking'}
+							(activeCategory =
+								activeCategory === 'Creative Thinking' ? null : 'Creative Thinking')}
+						aria-pressed={activeCategory === 'Creative Thinking'}
 						class="flex h-11 cursor-pointer items-center justify-center text-[17px] leading-8 transition-all delay-100 {activeCategory ===
-						'Design Thinking'
+						'Creative Thinking'
 							? 'border-b border-neutral-800 text-neutral-950'
 							: 'text-neutral-500 hover:text-neutral-950'}"
 					>
-						Design Thinking
+						Creative Thinking
 					</button>
 				</div>
 				<!-- main links   -->

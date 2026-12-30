@@ -25,21 +25,13 @@
 	class="bg-app m-auto no-scrollbar flex w-full max-w-[1920px] flex-col items-center justify-start p-5 pt-0 font-tlsans"
 >
 	<header
-		class=" fixed z-50 flex h-25 w-full max-w-[1920px] shrink-0 flex-col items-start justify-center bg-white px-5 text-sm sm:flex-row sm:items-center sm:justify-between"
+		class=" fixed z-50 flex h-25 w-full max-w-[1920px] shrink-0 flex-col items-start justify-center bg-white px-5 text-sm sm:h-20 sm:flex-row sm:items-center sm:justify-between"
 	>
 		<div class="flex flex-row items-center gap-4">
-			<a class=" font-tlsans text-3xl font-bold sm:text-3xl" href="/"> Aravinda </a>
+			<a class=" font-tlsans text-2xl font-bold sm:text-2xl" href="/"> Aravinda </a>
 		</div>
 
 		<div class="flex flex-row flex-wrap items-center gap-5 text-base">
-			<a
-				target="_blank"
-				class="flex items-center justify-center border-b border-white text-[17px] leading-8 text-neutral-500 transition-all delay-50 hover:border-neutral-500 hover:text-neutral-950"
-				href="https://dribbble.com/aravinda"
-			>
-				Dribbble
-			</a>
-
 			<a
 				class="flex items-center justify-center border-b border-white text-[17px] leading-8 text-neutral-500 transition-all delay-50 hover:border-neutral-500 hover:text-neutral-950"
 				href="/projects"
@@ -49,7 +41,7 @@
 
 			<a
 				class="flex items-center justify-center border-b border-white text-[17px] leading-8 text-neutral-500 transition-all delay-50 hover:border-neutral-500 hover:text-neutral-950"
-				href="/aboutus"
+				href="/about"
 			>
 				About
 			</a>
@@ -60,12 +52,20 @@
 			>
 				Contact
 			</a>
+
+			<a
+				target="_blank"
+				class="flex items-center justify-center border-b border-white text-[17px] leading-8 text-neutral-500 transition-all delay-50 hover:border-neutral-500 hover:text-neutral-950"
+				href="https://dribbble.com/aravinda"
+			>
+				Dribbble
+			</a>
 		</div>
 	</header>
 
 	<main
 		bind:this={container}
-		class=" mt-25 flex h-screen min-h-0 w-full flex-1 shrink-0 flex-col items-start justify-start"
+		class=" mt-15 flex h-screen min-h-0 w-full flex-1 shrink-0 flex-col items-start justify-start sm:mt-20"
 	>
 		{@render children()}
 	</main>
