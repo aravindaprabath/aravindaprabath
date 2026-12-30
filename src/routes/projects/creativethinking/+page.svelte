@@ -29,7 +29,7 @@
 				target="_blank"
 				rel="noopener noreferrer"
 			>
-				Future of Jobs Report 2027
+				World Economic Forum Jobs Report 2027
 			</a>
 		</div>
 
