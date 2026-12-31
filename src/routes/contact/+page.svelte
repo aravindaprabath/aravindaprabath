@@ -18,13 +18,15 @@
 		in:fly={{ y: 20, duration: 700 }}
 		class="mb-10 flex w-full flex-col items-start justify-start gap-25"
 	>
-		<div class="pt-30">
+		<div
+			class=" mt-10 flex h-max w-full shrink-0 flex-col items-start justify-start py-15 md:w-250 md:py-20"
+		>
 			<Heading
 				heading="Lets build something meaningfull"
 				// content=" Open to full-time positions and collaborations."
 			/>
 			<div class=" mt-10 flex h-auto w-full flex-col flex-wrap justify-start gap-2">
-				<div class="flex flex-row gap-5">
+				<div class="flex flex-row flex-wrap gap-5">
 					<div>
 						<a
 							target="_blank"

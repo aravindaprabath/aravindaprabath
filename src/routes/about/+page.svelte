@@ -18,7 +18,9 @@
 		in:fly={{ y: 20, duration: 700 }}
 		class="mb-10 flex w-full flex-col items-start justify-start gap-25"
 	>
-		<div class="pt-30">
+		<div
+			class=" mt-10 flex h-max w-full shrink-0 flex-col items-start justify-start py-15 md:w-250 md:py-20"
+		>
 			<Heading heading="About Me" content=" Open to full-time positions and collaborations." />
 		</div>
 
