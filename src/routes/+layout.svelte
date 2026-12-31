@@ -25,7 +25,7 @@
 	class="bg-app m-auto no-scrollbar flex w-full max-w-[1920px] flex-col items-center justify-start p-5 pt-0 font-tlsans sm:p-10 sm:pt-0"
 >
 	<header
-		class=" fixed z-50 flex h-25 w-full max-w-[1920px] shrink-0 flex-col items-start justify-center border bg-white px-5 text-sm sm:h-20 sm:flex-row sm:items-center sm:justify-between sm:px-10"
+		class=" fixed z-50 flex h-25 w-full max-w-[1920px] shrink-0 flex-col items-start justify-center bg-white px-5 text-sm sm:h-20 sm:flex-row sm:items-center sm:justify-between sm:px-10"
 	>
 		<div class="flex flex-row items-center gap-4">
 			<a class=" font-tlsans text-2xl font-bold sm:text-2xl" href="/"> Aravinda </a>
