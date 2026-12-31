@@ -3,7 +3,7 @@
 	import Heading from '#lib/components/Heading.svelte';
 	import { fly } from 'svelte/transition';
 	let creativeThinkingHero =
-		'https://images.unsplash.com/photo-1763626712258-49c61d341f0a?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+		'https://images.unsplash.com/vector-1751292759569-4f83fdafac44?q=80&w=2592&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 	// import creativeThinkingHero from '#lib/assets/blog/creative-thinking-hero.png';
 
 	let show = $state(false);
@@ -66,7 +66,7 @@
 				<div class="aspect-2/3 w-full overflow-hidden">
 					<img
 						class="h-full w-full object-cover object-center transition-transform duration-300 hover:scale-[1.008]"
-						src="https://images.unsplash.com/photo-1784063452497-a27ed91b3329?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+						src="https://images.unsplash.com/vector-1754402489297-abcb874125c0?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
 						alt=""
 					/>
 				</div>
@@ -74,7 +74,7 @@
 				<div class="aspect-2/3 w-full overflow-hidden">
 					<img
 						class="h-full w-full object-cover object-center transition-transform duration-300 hover:scale-[1.008]"
-						src="https://images.unsplash.com/photo-1500462918059-b1a0cb512f1d?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+						src="https://images.unsplash.com/vector-1753674272526-61ee8c282428?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
 						alt=""
 					/>
 				</div>
@@ -82,7 +82,7 @@
 				<div class="aspect-2/3 w-full overflow-hidden">
 					<img
 						class="h-full w-full object-cover object-center transition-transform duration-300 hover:scale-[1.008]"
-						src="https://images.unsplash.com/photo-1580642682609-8b6ab251fbb7?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+						src="https://images.unsplash.com/vector-1792311631384-5a0b3d11334c?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
 						alt=""
 					/>
 				</div>
