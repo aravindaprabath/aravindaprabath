@@ -13,28 +13,32 @@
 	});
 </script>
 
-{#if show}
-	<main
-		in:fly={{ y: 20, duration: 700 }}
-		class="mb-10 flex w-full flex-col items-start justify-start gap-25"
-	>
+<!-- Intro  -->
+<div class="mb-10 flex h-auto w-full">
+	{#if show}
 		<div
+			in:fly={{ y: 20, duration: 800 }}
+			id="myDiv"
 			class=" mt-10 flex h-max w-full shrink-0 flex-col items-start justify-start py-15 md:w-250 md:py-20"
 		>
-			<Heading heading="About Me" content=" Open to full-time positions and collaborations." />
-		</div>
-
-		<div class="flex w-full flex-col" in:fly={{ y: 20, duration: 700, delay: 300 }}>
-			<div class=" w-full overflow-hidden">
-				<img
-					class="h-full w-full object-cover object-center transition-transform duration-300 hover:scale-[1.008]"
-					src={northbeampay2}
-					alt="Neon Loom project preview"
-				/>
+			<div class=" mb-3 flex h-auto w-full flex-col">
+				<div>
+					<div class=" text-4xl font-bold text-neutral-950">Hey, I'm Aravinda</div>
+				</div>
+				<div class=" mt-2 font-figtree text-2xl leading-9 text-neutral-600">
+					Product & Graphic Design • Creative Thinking • Art
+				</div>
 			</div>
-			<!-- <div class="mt-2 h-3 text-neutral-500 italic">
-				Exploration 01 — Testing card surfaces, typographic contrast, and functional status accents
-			</div> -->
+			<div class=" mb-10 flex w-full flex-col justify-start gap-5">
+				<div class=" text-xl leading-8 text-neutral-500">
+					This is my design studio and creative playground, a space to explore, experiment, and
+					share ideas. I bridge product design, front-end engineering, and brand systems to build
+					digital experiences that feel genuinely human. In a landscape crowded with AI and
+					automated noise, I focus on what’s hardest to replace—analytical problem-solving, visual
+					craft, and original creative direction. Open to full-time positions and collaborations.
+				</div>
+			</div>
 		</div>
-	</main>
-{/if}
+	{/if}
+</div>
+<!-- Intro  -->

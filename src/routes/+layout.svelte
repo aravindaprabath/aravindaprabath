@@ -22,7 +22,7 @@
 </svelte:head>
 
 <div
-	class="bg-app m-auto no-scrollbar flex w-full max-w-[1920px] flex-col items-center justify-start p-5 pt-0 font-tlsans sm:p-10 sm:pt-0"
+	class="bg-app m-auto no-scrollbar flex min-h-screen w-full max-w-[1920px] flex-col items-center justify-start p-5 pt-0 font-tlsans sm:p-10 sm:pt-0"
 >
 	<header
 		class=" fixed z-50 flex h-25 w-full max-w-[1920px] shrink-0 flex-col items-start justify-center bg-white px-5 text-sm sm:h-20 sm:flex-row sm:items-center sm:justify-between sm:px-10"
@@ -65,10 +65,26 @@
 
 	<main
 		bind:this={container}
-		class=" mt-15 flex h-screen min-h-0 w-full flex-1 shrink-0 flex-col items-start justify-start sm:mt-20"
+		class="mt-15 flex min-h-0 w-full flex-1 flex-col items-start justify-start sm:mt-20"
 	>
 		{@render children()}
 	</main>
+	<footer class="mt-25 w-full">
+		<div class="flex h-full w-full max-w-[800px] flex-col items-start justify-start">
+			<span class="  text-base text-lg leading-8 font-semibold text-neutral-800">
+				© 2027 Aravinda. All rights reserved.
+			</span>
+			<span class=" text-base leading-8 font-semibold text-neutral-800">
+				Designed & built by Aravinda · Open to full-time roles and collaborations.
+			</span>
+			<span class=" text-base text-neutral-500">
+				All images, artworks, interface concepts, and written content featured on this site are the
+				intellectual property of Aravinda unless otherwise noted. No part of this portfolio may be
+				copied, distributed, or used for commercial purposes or AI training without prior written
+				consent.
+			</span>
+		</div>
+	</footer>
 </div>
 
 <style>
