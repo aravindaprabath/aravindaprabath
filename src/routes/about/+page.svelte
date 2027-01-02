@@ -3,8 +3,8 @@
 	import Heading from '#lib/components/Heading.svelte';
 	import { fly } from 'svelte/transition';
 
-	let northbeampay2 =
-		'https://images.unsplash.com/photo-1553877522-43269d4ea984?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+	let aboutMeCover =
+		'https://images.unsplash.com/photo-1582150950901-f5cceee3939c?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 
 	let show = $state(false);
 
@@ -26,7 +26,7 @@
 					<div class=" text-4xl font-bold text-neutral-950">Hey, I'm Aravinda</div>
 				</div>
 				<div class=" mt-2 font-figtree text-2xl leading-9 text-neutral-600">
-					Product & Graphic Design • Creative Thinking • Art
+					Product & Graphic Design • Creative Thinking • Photography & Art
 				</div>
 			</div>
 			<div class=" mb-10 flex w-full flex-col justify-start gap-5">
@@ -40,5 +40,15 @@
 			</div>
 		</div>
 	{/if}
+</div>
+
+<div class="flex w-full flex-col" in:fly={{ y: 20, duration: 700, delay: 300 }}>
+	<div class=" w-full overflow-hidden">
+		<img
+			class="h-full w-full object-cover object-center transition-transform duration-300 hover:scale-[1.008]"
+			src={aboutMeCover}
+			alt="Neon Loom project preview"
+		/>
+	</div>
 </div>
 <!-- Intro  -->

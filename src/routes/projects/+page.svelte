@@ -111,9 +111,9 @@
 						<div class=" text-4xl font-bold text-neutral-950">My Projects</div>
 					</div>
 					<div class=" mt-2 font-figtree text-2xl leading-9 text-neutral-600">
-						A curated body of work across the design, engineering, and art spaces I actively work
-						in, pairing client commissions with independent builds. Each piece reflects structured
-						problem-solving, human judgment, and craft. Filter below to explore.
+						A curated body of work across the design, engineering, photography and art spaces I
+						actively work in, pairing client commissions with independent builds. Each piece
+						reflects structured problem-solving, human judgment, and craft. Filter below to explore.
 					</div>
 				</div>
 				<!-- logo  -->
